@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout Form Revised</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-100">
+
+    <div class="text-center pt-10 pb-8 px-4">
+
+        <h1 class="text-3xl font-bold tracking-tight mb-3">
+            Checkout Form 
+        </h1>
+
+        <p class="text-gray-600 max-w-3xl mx-auto leading-relaxed">
+            This Project was created thanks to the prewritten Tailwind CSS file. It contains a great amount of code that could be used in the checkout form. For example, if an individual attempt to submit the form without completing it, a validation might be triggered.
+        </p>
+
+    </div>
+
+    <div class="max-w-6xl mx-auto px-4 pb-16">
+
+        <div class="grid lg:grid-cols-12 gap-8">
+
+<!--Left Form-->
+            <div class="lg:col-span-8 bg-white p-8 rounded-2xl shadow-sm border border-gray-200">
+
+                <form class="space-y-8" novalidate>
+
+                    <h4 class="text-lg font-semibold tracking-tight">
+                        Billing Address
+                    </h4>
+
+                    <div class="grid md:grid-cols-2 gap-6">
+                       
+<!--First Name Children-->
+                        <div>
+
+                            <label class="block text-sm font-medium mb-1">
+                                First Name
+                            </label>
+
+                            <input type="text" required class="w-full h-11 border border-gray-300 rounded-lg px-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+
+                        </div>
+
+<!--Last Name Children-->
+                        <div>
+
+                            <label class="block text-sm font-medium mb-1">
+                                Last Name 
+                            </label>
+
+                            <input type="text" required class="w-full h-11 border border-gray-300 rounded-lg px-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        
+                        </div>
+
+<!--User Name Children-->
+                        <div class="md:col-span-2">
+
+                            <label class="block text-sm font-medium mb-1">
+                                Username
+                            </label>
+
+                            <div class="flex">
+
+                                <span class="bg-gray-100 border border-gray-300 border-r-0 px-3 flex items-center rounded-l-lg">
+                                    @
+                                </span>
+
+                                <input type="text" required class="w-full h-11 border border-gray-300 rounded-r-lg px-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+
+                            </div>
+
+                        </div>
+
+<!--Email Optional Children-->
+                        <div class="md:col-span-2">
+
+                            <label class="block text-sm font-medium mb-1">
+                                Email <span class="text-gray-500">(Optional)</span>
+                            </label>
+
+                            <input type="email" class="w-full h-11 border border-gray-300 rounded-lg px-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+
+                        </div>
+
+<!--Address Name Children-->
+                        <div class="md:col-span-2">
+
+                            <label class="block text-sm font-medium mb-1">
+                                Address
+                            </label>
+
+                            <input type="text" required class="w-full h-11 border border-gray-300 rounded-lg px-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+
+                        </div>
+
+<!--Address 2 Name Children-->
+                        <div class="md:col-span-2">
+
+                            <label class="block text-sm font-medium mb-1">
+                                Address 2 <span class="text-gray-500">(Optional)</span>
+                            </label>
+
+                            <input type="text" class="w-full h-11 border border-gray-300 rounded-lg px-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+
+                        </div>
+
+<!--Country Name Children-->
+                        <div>
+
+                            <label class="block text-sm font-medium mb-1">
+                                Country
+                            </label>
+
+                            <select required class="w-full h-11 border border-gray-300 rounded-lg px-3 bg-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                <option value="">Choose...</option>
+                                <option>United States</option>
+                                <option>China</option>
+                                <option>Canada</option>
+                                <option>Japan</option>
+                                <option>Spain</option>
+                                <option>United Kingdom</option>
+                                <option>Italy</option>
+                                <option>France</option>
+                                <option>North Korea</option>
+                                <option>South Korea</option>
+                                <option>Others</option>
+                            </select>
+                            
+                        </div>
+
+<!--State/Province Name Children-->
+                        <div>
+
+                            <label class="block text-sm font-medium mb-1">
+                                State/Province
+                            </label>
+
+                            <input type="text" class="w-full h-11 border border-gray-300 rounded-lg px-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+
+                        </div>
+
+<!--Zip Code Children-->
+                        <div>
+
+                            <label class="block text-sm font-medium mb-1">
+                                Zip
+                            </label>
+
+                            <input type="text" required class="w-full h-11 border border-gray-300 rounded-lg px-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+
+                        </div>
+                
+                    </div>
+
+                    <hr class="border-gray-200">
+
+                    <div class="space-y-3 text-sm">
+
+                        <label class="flex items-center gap-3 text-sm">
+
+                            <input type="checkbox" class="accent-blue-600 w-4 h-4">
+
+                            <span>
+                                Safe this Information for next time.
+                            </span>
+
+                        </label>
+
+                    </div>
+
+                    <hr class="border-gray-200">
+
+                    <h4 class="text-lg font-semibold tracking-tight">
+                        Payment
+                    </h4>
+
+                    <div class="space-y-3 text-sm">
+
+                        <label class="flex items-center gap-3">
+                            <input type="radio" name="paymentMethod" class="accent-blue-600">
+                            Credit Card
+                        </label>
+
+                        <label class="flex items-center gap-3">
+                            <input type="radio" name="paymentMethod" class="accent-blue-600">
+                            Debit Card
+                        </label>
+
+                        <label class="flex items-center gap-3">
+                            <input type="radio" name="paymentMethod" class="accent-blue-600">
+                            PayPal
+                        </label>
+
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-4 mt-4">
+
+                        <div>
+
+                            <label class="block text-sm font-medium">
+                                Name on Card
+                            </label>
+
+                            <input type="text" required class="w-full border border-gray-300 rounded-lg px-3">
+
+                        </div>
+
+                        <div>
+
+                            <label class="block text-sm font-medium">
+                                Card Number 
+                            </label>
+
+                            <input type="text" required class="w-full border border-gray-300 rounded-lg px-3">
+
+                        </div>
+
+                        <div>
+
+                            <label class="block text-sm font-medium">
+                                Expiration
+                            </label>
+
+                            <input type="text" required class="w-full border border-gray-300 rounded-lg px-3">
+
+                        </div>
+
+                        <div>
+
+                            <label class="block text-sm font-medium">
+                                CVV
+                            </label>
+
+                            <input type="text" required class="w-full border border-gray-300 rounded-lg px-3">
+
+                        </div>
+
+                    </div>
+
+                    <hr class="my-6">
+
+                    <button type="submit" class="w-full bg-blue-600 text-white py-3 rounded-lg font-semibold hover:bg-blue-700 transition">
+                        Continue to Checkout 
+                    </button>
+                
+                </form>
+
+            </div>
+
+<!--Right Cart-->
+            <div class="md:col-span-4 bg-white p-6 rounded-xl shadow">
+
+                <div class="flex justify-between items-center mb-4">
+
+                    <h4 class="text-xl font-semibold">
+                        Your Cart
+                    </h4>
+
+                    <span class="bg-gray-500 text-white px-3 py-1 rounded-full text-sm">
+                        3
+                    </span>
+
+                </div>
+
+                <ul class="space-y-4 text-sm">
+
+                    <li class="flex justify-between">
+
+                        <div>
+
+                            <h6 class="font-medium">
+                                HTML Courses
+                            </h6>
+
+                            <p class="text-gray-500">
+                                Basic HTML Codes and Structures
+                            </p>
+
+                        </div>
+
+                        <span>
+                            $120
+                        </span>
+
+                    </li>
+
+                    <li class="flex justify-between">
+
+                        <div>
+
+                            <h6 class="font-medium">
+                                Linear Algebra
+                            </h6>
+
+                            <p class="text-gray-500">
+                                MIT Foundation Book
+                            </p>
+
+                        </div>
+
+                        <span>
+                            $76
+                        </span>
+
+                    </li>
+
+                    <li class="flex justify-between">
+
+                        <div>
+
+                            <h6 class="font-medium">
+                                AOPS Precalculus
+                            </h6>
+
+                            <p class="text-gray-500">
+                                Preparation for Calculus
+                            </p>
+
+                        </div>
+
+                        <span>
+                            $76
+                        </span>
+
+                    </li>
+
+                    <li class="flex justify-between text-green-600">
+
+                        <div>
+
+                            <h6 class="font-medium">
+                                Promo Code 
+                            </h6>
+
+                            <small>
+                                peterthegoat
+                            </small>
+
+                        </div> 
+                        
+                        <span>
+                            -$5
+                        </span>
+
+                    </li>
+
+                    <hr>
+
+                    <li class="flex justify-between font-bold">
+
+                        <span>
+                            Total (USD)
+                        </span>
+
+                        <span>
+                            $268
+                        </span>
+
+                    </li>
+
+                </ul>
+
+                <form class="mt-6 flex gap-2">
+
+                    <input type="text" placeholder="Promo Code" class="flex-1 border rounded-lg px-3 py-2">
+
+                    <button class="bg-gray-600 text-white px-4 py-2 rounded-lg hover:bg-gray-700">
+                        Redeem
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+    
+</body>
+
+</html>
